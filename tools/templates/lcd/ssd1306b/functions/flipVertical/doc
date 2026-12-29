@@ -1,0 +1,9 @@
+    /**
+     * @brief Performs vertical flip
+     *
+     * Performs vertical flip. To rotate the display by 180°,
+     * use both flipHorizontal() and flipVertical().
+     *
+     * @param mode 0 to disable vertical flip, 1 to enable
+     * @see flipHorizontal()
+     */

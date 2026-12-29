@@ -29,6 +29,7 @@ field) and verified against the auto-generated drivers in
 | Controller | BPP | Resolutions | Bus | Rotation | Invert | Contrast | HW scroll | Flip H/V | FB needed | Status | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | SSD1306 | 1 | 64x32, 64x48, 128x32, 128x64 | SPI, I2C, custom | sw | ✅ | ✅ | ✅ | ✅ | no | stable | The reference driver for this library. |
+| SSD1306B | 1 | 64x32, 64x48, 128x32, 128x64 | SPI, I2C, custom | sw | ✅ | ✅ | ✅ | ✅ | no | limited | SSD1306-compatible, uses the 9V charge pump and internal Iref. Current init sequence not yet verified on hardware. |
 | SH1106  | 1 | 128x64                        | SPI, I2C         | sw | ✅ | ✅ | ✅ | ✅ | no | stable | SSD1306-compatible command set with column offset. |
 | SH1107  | 1 | 128x64, 64x128                | SPI, I2C         | sw | ✅ | ✅ | ✅ | ✅ | yes (landscape) | limited | 64x128 landscape rotation requires a software framebuffer (memory layout is page-based on the long axis). |
 | PCD8544 | 1 | 84x48                         | SPI              | sw | —  | —  | —  | —  | no | stable | Nokia 5110. No invert / contrast API. |

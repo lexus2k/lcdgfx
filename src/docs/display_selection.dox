@@ -14,6 +14,8 @@ helps you select the right class for your hardware.
 |:-----------|:-----------|:----------|:----|:------|
 | SSD1306    | 128×64     | I2C, SPI  | ~1 KB | `DisplaySSD1306_128x64_I2C` / `_SPI` |
 | SSD1306    | 128×32     | I2C, SPI  | ~0.5 KB | `DisplaySSD1306_128x32_I2C` / `_SPI` |
+| SSD1306B   | 128×64     | I2C, SPI  | ~1 KB | `DisplaySSD1306B_128x64_I2C` / `_SPI` |
+| SSD1306B   | 128×32     | I2C, SPI  | ~0.5 KB | `DisplaySSD1306B_128x32_I2C` / `_SPI` |
 | SH1106     | 128×64     | I2C, SPI  | ~1 KB | `DisplaySH1106_128x64_I2C` / `_SPI` |
 | SH1107     | 128×64     | I2C, SPI  | ~1 KB | `DisplaySH1107_128x64_I2C` / `_SPI` |
 | SH1107     | 64×128     | I2C       | ~1 KB | `DisplaySH1107_64x128_I2C` |

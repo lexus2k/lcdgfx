@@ -1,0 +1,5 @@
+    /**
+     * Returns the current start line offset in GDRAM.
+     * @return current start line value
+     * @see setStartLine()
+     */

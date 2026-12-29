@@ -1,0 +1,5 @@
+    /**
+     * Switches display to inverted mode. In this mode, lit pixels
+     * become dark and dark pixels become lit.
+     * @see normalMode()
+     */

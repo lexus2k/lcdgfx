@@ -185,6 +185,7 @@ static void sdl_ssd1306_commands(uint8_t data)
         // 1-arg config commands: consume argument to avoid misinterpretation
         case 0x20: // Memory Addressing Mode
         case 0x8D: // Charge Pump Setting
+        case 0xAD: // Internal IREF Setting (SSD1306B)
         case 0xD5: // Display Clock Divide Ratio
         case 0xD9: // Pre-charge Period
         case 0xDA: // COM Pins Hardware Config
