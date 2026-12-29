@@ -9,8 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - **SSD1306B controller support** (64x32, 64x48, 128x32, 128x64; SPI and I2C):
-  same command set as SSD1306, but the init sequence enables the 9V charge pump
-  (`0x8D 0x95`) and the internal 30uA Iref (`0xAD 0x30`).
+  SSD1306-compatible driver whose init sequence enables the 9V charge pump
+  (`0x8D 0x95`) and the internal 30uA Iref (`0xAD 0x30`), with higher default
+  contrast and pre-charge than the SSD1306 driver.
 - **Opt-in DMA for ESP32 hardware SPI** (`CONFIG_ESP32_SPI_DMA_ENABLE`, off by
   default): routes the ESP32 SPI transport through a DMA channel with a
   DMA-capable flush buffer (size via `CONFIG_ESP32_SPI_DMA_BUFFER_SIZE`, default

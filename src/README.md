@@ -78,6 +78,8 @@ void loop()
 | :-------- |:---:|:---:|:---:|:---------|:---------|
 | SSD1306 128x64 | ✓ | ✓ |   | OLED | Monochrome |
 | SSD1306 128x32 | ✓ | ✓ |   | OLED | Monochrome |
+| SSD1306B 128x64 | ✓ | ✓ |   | OLED | Monochrome |
+| SSD1306B 128x32 | ✓ | ✓ |   | OLED | Monochrome |
 | SH1106 128x64 | ✓ | ✓ |   | OLED | Monochrome |
 | SH1107 128x64 | ✓ | ✓ |   | OLED | Monochrome |
 | SH1107 64x128 | ✓ |   |   | OLED | Monochrome |
