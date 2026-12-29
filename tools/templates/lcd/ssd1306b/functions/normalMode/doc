@@ -1,0 +1,4 @@
+    /**
+     * Switches display back to normal (non-inverted) mode.
+     * @see invertMode()
+     */
